@@ -1,0 +1,14 @@
+# Compiled binaries (publish these via GitHub Releases instead)
+*.exe
+*.o
+*.obj
+*.out
+
+# Editor / OS
+.vscode/
+.idea/
+*.dev
+*.layout
+*.depend
+.DS_Store
+Thumbs.db
