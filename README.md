@@ -2,7 +2,7 @@
 
 A console-based ordering system for a fictional cafe, **Starsbuck Beverages**, written in C++. A customer logs in, enters their details, orders from a 22-item menu, pays in cash and gets a printed receipt.
 
-Finals project of **Donn Ronniel G. Salapong**, Bachelor of Science in Computer Science (ACS1), San Beda University.
+Final project of **Donn Ronniel G. Salapong** for **CC102 (Computer Programming 1)**, made during his first year in the Bachelor of Science in Computer Science program (ACS1) at San Beda University. The course taught the basics of programming through C++, and the finals project was to apply all the fundamentals covered in the semester.
 
 ## Features
 
@@ -14,6 +14,15 @@ Finals project of **Donn Ronniel G. Salapong**, Bachelor of Science in Computer 
 - Order summary with total amount
 - Cash payment that rejects insufficient amounts and calculates change
 - Printed-style receipt, and an option to order again
+
+## Concepts applied
+
+- Variables, data types and operators
+- Conditionals and loops (`if`, `for`, `do-while`)
+- Arrays (menu names and prices) and a `struct` for order records
+- Functions for the welcome, loading, menu and end screens
+- String handling and input validation (masked password, product number and quantity checks)
+- Formatted console output with `iomanip`
 
 ## Menu
 
