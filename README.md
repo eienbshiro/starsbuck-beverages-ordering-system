@@ -1,4 +1,6 @@
-# Starsbuck Beverages Ordering System
+<p align="center"><img src="banner.svg" alt="Starsbuck Beverages Ordering System, a C++ console program with a retro computer welcome screen" width="100%"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Language-C++-16C60C?style=flat-square&logo=cplusplus&logoColor=ffffff&labelColor=0C0C0C" alt="Language C++"> <img src="https://img.shields.io/badge/Platform-Windows-16C60C?style=flat-square&logo=windows&logoColor=ffffff&labelColor=0C0C0C" alt="Platform Windows"> <img src="https://img.shields.io/badge/Course-CC102-16C60C?style=flat-square&logoColor=ffffff&labelColor=0C0C0C" alt="Course CC102"> <img src="https://img.shields.io/badge/Menu-22_items-16C60C?style=flat-square&logoColor=ffffff&labelColor=0C0C0C" alt="Menu 22 items"></p>
 
 A console-based ordering system for a fictional cafe, **Starsbuck Beverages**, written in C++. A customer logs in, enters their details, orders from a 22-item menu, pays in cash and gets a printed receipt.
 
